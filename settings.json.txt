@@ -1,0 +1,6 @@
+{
+  "mode": "orchestrator",
+  "entry": "./.claude/orchestrator.md",
+  "agentsDir": "./.claude/agents",
+  "temperature": 0.7
+}
